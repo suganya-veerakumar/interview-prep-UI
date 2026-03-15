@@ -28,7 +28,7 @@ function App() {
   };
 
   const handleDelete = (id) => {
-    Api.ydeleteQuestion(id)
+    Api.deleteQuestion(id)
       .then(() => setQuestions(questions.filter((q) => q.id !== id)))
       .catch((err) => console.error(err));
   };
